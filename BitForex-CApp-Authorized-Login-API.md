@@ -1,7 +1,7 @@
 ## Preparation
 BitForex CApp OAuth2.0 authorized login system is built based on the OAuth2.0 protocol standard. Before accessing BitForex CApp OAuth2.0 Login, you must request a client_id and a client_secret from BitForex.
 
-## 登录授权流程说明
+## Authorization Process
 BitForex OAuth2.0 authorized login allows BitForex users to securely log in to Third party websites.
 After a BitForex user uses authorization login to log in to a third-party website that uses BitForex Oauth2.0, the third party can obtain the user's API calling credentials (access_tokens) and use these access_tokens to call APIs authorized by the BitForex CApp Town. This allows the third party to obtain the basic information of users and their authorization.
 BitForex Oauth2.0 authorization login currently supports authorization_code mode, which is applicable to server-side application authorization. The overall process of this mode is as follows:
@@ -41,7 +41,7 @@ https://www.baidu.com/?error=access_denied&error_description=User%20denied%20acc
 
 After obtaining the code in Step 1, request the following link to obtain an access_token[POST]：
 https://capp.bitforex.com/oauth/token?client_id=unity-client&client_secret=unity&grant_type=authorization_code&code=GQ8qx&redirect_uri=http%3a%2f%2flocalhost%3a8080%2fspring-oauth-server%2funity%2fdashboard
-###### 参数说明
+###### Parameter Guide
 | Parameter | Type | Required | Default | Description |
 | --- | --- | --- | --- |--- |
 | client_id | String | yes |-| BitForex CApp client_id
@@ -50,7 +50,7 @@ https://capp.bitforex.com/oauth/token?client_id=unity-client&client_secret=unity
 | grant_type | String |yes|-| Fix value：authorization_code|
 | code | String |yes|-| Code from STEP 1|
 
-###### 返回说明
+###### Response Description
 ```
 {   
     "code":200,
