@@ -14,7 +14,7 @@ BitForex OAuth2.0 Payment Protocol allows users to transfer their BitForex asset
 
 
 - Protocol Guide:
-![](https://github.com/githubdev2020/bitforexdoc/blob/master/dddddddddddddd.jpg)
+![](https://github.com/githubdev2020/bitforexdoc/blob/master/pay.png)
 
 #### STEP 1, get payment transfer sign through access_token 
 
