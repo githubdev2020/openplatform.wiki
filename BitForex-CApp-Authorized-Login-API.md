@@ -84,3 +84,25 @@ access_token is the API call credential，the expiration period for the access_t
 ###### Refresh token Request [POST]：
 https://www.bitforex.com/oauth/token?grant_type=refresh_token&refresh_token=95844d87-f06e-4a4e-b76c-f16c5329e287
 
+
+#### Step 3: Obtain userId using code
+
+After obtaining the token in Step 2, request the following link to obtain an userId[POST]：
+https://www.bitforex.com/oauth/platform/user/info
+###### Parameter Guide
+| Parameter | Type | Required | Default | Description |
+| --- | --- | --- | --- |--- |
+| access_token | String | yes |-| BitForex CApp access_token
+
+
+###### Response Description
+```
+{   
+    "code":200,
+    "msg":"success",
+    "data":{
+           "userId":"xxxxx"
+    }
+}
+```
+
