@@ -18,7 +18,7 @@ BitForex Oauth2.0 authorization login currently supports authorization_code mode
 #### Step 1: Request CODE
 
 CApp users request Authorized Login, CApp server request link as below:
-https://capp.bitforex.com/oauth/authorize?client_id=test-client&redirect_uri=https%3a%2f%2fwww.baidu.com&response_type=code&scope=read
+https://www.bitforex.com/oauth/authorize?client_id=test-client&redirect_uri=https%3a%2f%2fwww.baidu.com&response_type=code&scope=read
 
 ###### Parameter Guide
 
@@ -40,7 +40,7 @@ https://www.baidu.com/?error=access_denied&error_description=User%20denied%20acc
 #### Step 2: Obtain access_token using code
 
 After obtaining the code in Step 1, request the following link to obtain an access_token[POST]：
-https://capp.bitforex.com/oauth/token?client_id=unity-client&client_secret=unity&grant_type=authorization_code&code=GQ8qx&redirect_uri=http%3a%2f%2flocalhost%3a8080%2fspring-oauth-server%2funity%2fdashboard
+https://www.bitforex.com/oauth/token?client_id=unity-client&client_secret=unity&grant_type=authorization_code&code=GQ8qx&redirect_uri=http%3a%2f%2flocalhost%3a8080%2fspring-oauth-server%2funity%2fdashboard
 ###### Parameter Guide
 | Parameter | Type | Required | Default | Description |
 | --- | --- | --- | --- |--- |
@@ -82,5 +82,5 @@ access_token is the API call credential，the expiration period for the access_t
 2. Refresh before access_token is expired, refresh_token will NOT create a new access_token，ONLY a new expiration period will be provided, in another word the access_token expiration period will be extended.
 ```
 ###### Refresh token Request [POST]：
-https://capp.bitforex.com/oauth/token?grant_type=refresh_token&refresh_token=95844d87-f06e-4a4e-b76c-f16c5329e287
+https://www.bitforex.com/oauth/token?grant_type=refresh_token&refresh_token=95844d87-f06e-4a4e-b76c-f16c5329e287
 
