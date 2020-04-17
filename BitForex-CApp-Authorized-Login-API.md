@@ -69,13 +69,14 @@ Response Parameter Guide：
 | --- | --- | --- |
 | access_token | String | API call credential
 | refresh_token | String |The access_token refreshed by the user|
-| expires_in | String |The time to expiration of the API call credential (access_token), in seconds.|
+| access_token_deadline| Long| The time to expiration of the API call credential (access_token), in millisecond.|
+| refresh_token_deadline| Long| The time to expiration of the API call credential (refresh_token ), in millisecond.|
 > After obtaining the access_token, BitForex users info will be available according to access_token.
 
 
 ###### Refresh the access_token expiration period.
 
-access_token is the API call credential，the expiration period for the access_token is considerably short（2 hours)，use refresh_token to refresh/restart the expiration period when the access_token is expired ，access_token refresh results:
+access_token is the API call credential，the expiration period for the access_token is considerably short（12 hours)，use refresh_token to refresh/restart the expiration period when the access_token is expired ，access_token refresh results:
 
 ```
 1. Refresh when access_token is expired，refresh_token will create a new access_token and a new expiration period；
