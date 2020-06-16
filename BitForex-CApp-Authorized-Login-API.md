@@ -89,7 +89,7 @@ https://www.bitforex.com/oauth/token?grant_type=refresh_token&refresh_token=9584
 #### Step 3: Obtain userId using code
 
 After obtaining the token in Step 2, request the following link to obtain an userId[POST]：
-https://www.bitforex.com/oauth/platform/user/info
+https://www.bitforex.com/platform/user/info
 ###### Parameter Guide
 | Parameter | Type | Required | Default | Description |
 | --- | --- | --- | --- |--- |
