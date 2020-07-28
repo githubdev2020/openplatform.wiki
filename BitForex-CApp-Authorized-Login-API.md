@@ -106,4 +106,23 @@ https://www.bitforex.com/platform/user/info
     }
 }
 ```
+#### other: check the user is online with current session by access_token
+
+After obtaining the userId in Step 3, request the following link to judge user is online with current session by jsonp[GET]：
+https://www.bitforex.com/appapi/user/isSessionOnline
+###### Parameter Guide
+| Parameter | Type | Description |
+| --- | --- | --- |
+| openId | String | userId obtained from step 3
+| clientId| String | CApp client_id
+
+
+###### Response Description
+```
+{   
+    "code":200,
+    "msg":"success",
+    "data":true
+}
+```
 
