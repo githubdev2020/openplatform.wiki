@@ -22,7 +22,7 @@ please using https://www.bitforex.com for pc，using https://m.bitforex.com for 
 
 #### STEP 1, get payment transfer sign through access_token 
 
-[POST]https://capp.bitforex.com/platform/transfer/verCode
+[POST]https://www.bitforex.com/platform/transfer/verCode
 request BitForex users agreement confirmation
 ###### Parameter Guide（json Requestbody）
 > Params
@@ -56,7 +56,7 @@ access_token:  access_token after the authorized login
 
 ```
 curl -X POST \
-  'https://capp.bitforex.com/platform/transfer/verCode?access_token=b52fe597-7131-4652-b6c2-5a0205e60bbb' \
+  'https://www.bitforex.com/platform/transfer/verCode?access_token=b52fe597-7131-4652-b6c2-5a0205e60bbb' \
   -H 'cache-control: no-cache' \
   -H 'content-type: application/json' \
   -d '{"amount":2,"clientID":"test-client","coinCode":"btc","clientTransferId":"3"}'
