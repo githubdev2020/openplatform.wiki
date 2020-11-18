@@ -68,7 +68,7 @@ After getting the sign from the STEP 1，the third party page redirect user to B
 1.sign ：from STEP 1
 2.client_id： client_id from the third party
 3.redirect_uri：response page
-4.platform：Support pc and h5, the default value is pc
+4.platform：Support pc and h5(use https://m.bitforex.com in the case), the default value is pc
 
 ```
 Redirect to BitForex page：
