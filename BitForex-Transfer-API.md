@@ -16,6 +16,10 @@ BitForex OAuth2.0 Payment Protocol allows users to transfer their BitForex asset
 - Protocol Guide:
 ![](https://github.com/githubdev2020/bitforexdoc/blob/master/pay.png)
 
+
+#### notice
+please using https://www.bitforex.com for pc，using https://m.bitforex.com for mobile,In the following docking process.
+
 #### STEP 1, get payment transfer sign through access_token 
 
 [POST]https://capp.bitforex.com/platform/transfer/verCode
@@ -64,6 +68,7 @@ After getting the sign from the STEP 1，the third party page redirect user to B
 1.sign ：from STEP 1
 2.client_id： client_id from the third party
 3.redirect_uri：response page
+4.platform：Support PC and H5, the default value is PC
 
 ```
 Redirect to BitForex page：
