@@ -15,6 +15,10 @@ BitForex Oauth2.0 authorization login currently supports authorization_code mode
 
 - Below is the sequence diagram of how to obtain Access_token:：
 ![](https://github.com/githubdev2020/bitforexdoc/blob/master/1580652551988.jpg)
+
+#### notice
+please use https://www.bitforex.com for pc，use https://m.bitforex.com for mobile,In the following docking process.
+
 #### Step 1: Request CODE
 
 CApp users request Authorized Login, CApp server request link as below:
@@ -28,6 +32,7 @@ https://www.bitforex.com/oauth/authorize?client_id=test-client&redirect_uri=http
 | response_type | String |yes|code|Fix value：code|
 | redirect_uri | String |yes|-| The page returned back to after the authorized login is required to be same as the one submitted to BitForex|
 | scope | String |yes|-| CApp authorization scope. To obtain the user's personal information, enter read.|
+| platform | String |no|-| Support PC and H5(use https://m.bitforex.com in the case), the default value is PC.|
 ###### Response Description
 After the user taps "Authorize", the CApp is launched and redirects to an authorization redirect_uri
 ```
