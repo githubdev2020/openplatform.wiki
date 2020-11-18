@@ -32,7 +32,7 @@ https://www.bitforex.com/oauth/authorize?client_id=test-client&redirect_uri=http
 | response_type | String |yes|code|Fix value：code|
 | redirect_uri | String |yes|-| The page returned back to after the authorized login is required to be same as the one submitted to BitForex|
 | scope | String |yes|-| CApp authorization scope. To obtain the user's personal information, enter read.|
-| platform | String |no|-| Support PC and H5(use https://m.bitforex.com in the case), the default value is PC.|
+| platform | String |no| pc | Support pc and h5(use https://m.bitforex.com in the case), the default value is pc.|
 ###### Response Description
 After the user taps "Authorize", the CApp is launched and redirects to an authorization redirect_uri
 ```
