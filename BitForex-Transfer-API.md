@@ -65,9 +65,13 @@ curl -X POST \
 #### STEP 2，users confirms the payment transfer
 
 After getting the sign from the STEP 1，the third party page redirect user to BitForex payment confirmation page，link：https://www.bitforex.com/plaweb/transfer_confirm，must include 4 parameters below:
+
 1.sign ：from STEP 1
+
 2.client_id： client_id from the third party
+
 3.redirect_uri：response page
+
 4.platform：Support pc and h5(use https://m.bitforex.com in the case), the default value is pc
 
 ```
