@@ -76,7 +76,7 @@ After getting the sign from the STEP 1，the third party page redirect user to B
 
 ```
 Redirect to BitForex page：
-https://www.bitforex.com/en/capptown/payment?sign=xxxxx&client_id=xxxxx&redirect_uri=xxxxxx
+https://www.bitforex.com/plaweb/transfer_confirm?sign=xxxxx&client_id=xxxxx&redirect_uri=xxxxxx
 ```
 
 #### STEP 3，user confirmation
