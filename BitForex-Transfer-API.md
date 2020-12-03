@@ -144,7 +144,7 @@ curl -X POST \
   -H 'content-type: application/json' \
   -H 'time: 1581258844000' \
   -H 'sign: bd66f9cd-c238-e6d4-6627-3c1db1628f3d' \
-  -d '{"type":"app2bitforex","amount":2,"clientID":"test-client","coinCode":"btc","clientTransferId":"3","bitforexTransferId":"2313512412", "userId" : "1234"}'
+  -d '{"type":"app2bitforex","amount":2,"clientID":"test-client","coinCode":"btc","clientTransferId":"3","orderId":"2313512412", "userId" : "1234"}'
 ```
 ###### Parameter Guide
 > Http Headers
@@ -164,7 +164,7 @@ curl -X POST \
     "clientID":"test-client", //clientID
 "coinCode":"btc",  //coin name
  "clientTransferId":"3", //third party payment id（from STEP 1）
-    "bitforexTransferId": "2313512412" //unique id for this request from bitforex
+    "orderId": "2313512412" //unique id for this request from bitforex
     "result":"1", //1success，0 fail
     "failureMsg": "btc not enough", //fail reason
     "userId" : "1234" //user userId
